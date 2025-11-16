@@ -1,0 +1,9 @@
+import mysql.connector
+
+def get_connection():
+    return mysql.connector.connect(
+        host="localhost",       # Keep this same
+        user="local host roommate bill",            # Your MySQL username
+        password="",  # <-- change this
+        database="Billdb"
+    )
