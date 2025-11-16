@@ -1,9 +1,10 @@
 import mysql.connector
+mysql-connector-python==8.0.33
 
 def get_connection():
     return mysql.connector.connect(
         host="localhost",       # Keep this same
         user="local host roommate bill",            # Your MySQL username
-        password="",  # <-- change this
+        password="YOUR_PASSWORD",  # <-- change this
         database="Billdb"
     )
