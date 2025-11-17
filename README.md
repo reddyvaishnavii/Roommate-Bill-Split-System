@@ -101,7 +101,6 @@ Roommate-Bill-Split-System/
 ├── requirements.txt        # Python dependencies
 ├── README.md              # This file
 ├── .gitignore             # Git ignore rules
-├── screenshots/           # Application screenshots
 └── docs/                  # Documentation and diagrams
     ├── ER_Diagram.jpg
     └── Schema_Diagram.jpg
